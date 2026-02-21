@@ -20,7 +20,7 @@ export function Footer() {
             </div>
             <Link href="https://dkrain.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Briefcase className="h-4 w-4 text-primary" />
-                <span>Portfolio</span>
+                <span>contactMe</span>
             </Link>
           </div>
           <div className="flex items-center gap-2">
