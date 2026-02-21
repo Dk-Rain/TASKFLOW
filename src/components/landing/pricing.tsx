@@ -6,7 +6,7 @@ import { Check } from "lucide-react";
 const plans = [
   {
     name: "Free",
-    price: "$0",
+    price: "₦0",
     period: "/month",
     description: "For individuals getting started with task management.",
     features: ["Up to 100 tasks", "Basic task organization", "1 user"],
@@ -14,7 +14,7 @@ const plans = [
   },
   {
     name: "Pro",
-    price: "$8",
+    price: "₦3,500",
     period: "/user/month",
     description: "For professionals who need more power and features.",
     features: ["Unlimited tasks", "AI Smart Sort", "Advanced reporting", "Priority support"],
@@ -22,7 +22,7 @@ const plans = [
   },
   {
     name: "Team",
-    price: "$15",
+    price: "₦7,000",
     period: "/user/month",
     description: "For teams to collaborate and track work together.",
     features: ["All Pro features", "Team workspaces", "User roles & permissions", "Centralized billing"],
