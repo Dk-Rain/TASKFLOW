@@ -38,7 +38,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-foreground/60 gap-4">
-          <p>© {new Date().getFullYear()} TaskFlow Inc. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} TaskFlow App. All rights reserved.</p>
           <p>
             Designed by{' '}
             <Link 
