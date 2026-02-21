@@ -24,6 +24,7 @@ export function Features() {
     <div className="container px-4 md:px-6">
       <div className="flex flex-col items-center space-y-4 text-center">
         <div className="space-y-2">
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Key Features</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
             Everything you need, nothing you don't.
           </h2>
@@ -34,7 +35,7 @@ export function Features() {
       </div>
       <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12">
         {features.map((feature, i) => (
-          <Card key={i} className="text-left">
+          <Card key={i} className="text-left bg-card/80 backdrop-blur-sm border-primary/10 hover:border-primary/30 transition-all hover:shadow-lg hover:shadow-primary/10">
             <CardHeader>
               {feature.icon}
               <CardTitle>{feature.title}</CardTitle>

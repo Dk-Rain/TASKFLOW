@@ -21,6 +21,7 @@ export function Header() {
 
   const navLinks = [
     { href: "#features", label: "Features" },
+    { href: "#ai-demo", label: "Demo" },
     { href: "#testimonials", label: "Testimonials" },
     { href: "#pricing", label: "Pricing" },
   ];
@@ -32,29 +33,27 @@ export function Header() {
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
         hasScrolled
-          ? "border-b border-border/40 bg-background/95 backdrop-blur-sm"
+          ? "border-b border-border/40 bg-background/80 backdrop-blur-sm"
           : "bg-transparent"
       )}
     >
-      <div className="container flex h-16 items-center">
+      <div className="container flex h-20 items-center">
         <Link href="#" className="mr-6 flex items-center gap-2">
-          <ListChecks className="h-6 w-6 text-primary" />
-          <span className="font-bold">TaskFlow</span>
+          <ListChecks className="h-7 w-7 text-primary" />
+          <span className="text-xl font-bold">TaskFlow</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-foreground/60 transition-colors hover:text-foreground/80"
+              className="text-foreground/70 transition-colors hover:text-foreground"
             >
               {link.label}
             </Link>
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-4">
-          <Button variant="ghost">Log In</Button>
-          <Button>Get Started</Button>
           <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">

@@ -16,13 +16,13 @@ export default function Home() {
         <AnimatedSection id="features" className="py-12 md:py-24 lg:py-32">
           <Features />
         </AnimatedSection>
-        <AnimatedSection id="ai-demo" className="py-12 md:py-24 lg:py-32 bg-card/50">
+        <AnimatedSection id="ai-demo" className="py-12 md:py-24 lg:py-32 bg-background bg-[radial-gradient(ellipse_80%_80%_at_50%_120%,hsl(var(--primary)/0.1),rgba(255,255,255,0))]">
            <AiDemo />
         </AnimatedSection>
         <AnimatedSection id="testimonials" className="py-12 md:py-24 lg:py-32">
           <Testimonials />
         </AnimatedSection>
-        <AnimatedSection id="pricing" className="py-12 md:py-24 lg:py-32 bg-card/50">
+        <AnimatedSection id="pricing" className="py-12 md:py-24 lg:py-32 bg-background bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,hsl(var(--primary)/0.1),rgba(255,255,255,0))]">
           <Pricing />
         </AnimatedSection>
       </main>

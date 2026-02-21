@@ -4,11 +4,13 @@ import { Github, Linkedin, Twitter, ListChecks } from 'lucide-react';
 
 export function Footer() {
   return (
-    <footer className="bg-card border-t">
+    <footer className="bg-background border-t border-primary/10">
       <div className="container py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2">
-          <ListChecks className="h-6 w-6 text-primary" />
-          <p className="text-sm text-foreground/80 font-semibold">TaskFlow</p>
+          <Link href="#" className="flex items-center gap-2">
+            <ListChecks className="h-6 w-6 text-primary" />
+            <p className="text-sm text-foreground/80 font-semibold">TaskFlow</p>
+          </Link>
         </div>
         <p className="text-sm text-foreground/60">
           © {new Date().getFullYear()} TaskFlow Inc. All rights reserved.

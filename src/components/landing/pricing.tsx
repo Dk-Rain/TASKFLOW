@@ -34,25 +34,27 @@ export function Pricing() {
   return (
     <div className="container px-4 md:px-6">
       <div className="flex flex-col items-center space-y-4 text-center">
-        <div className="space-y-2">
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
-            Find the perfect plan
-          </h2>
-          <p className="mx-auto max-w-[700px] text-foreground/80 md:text-xl/relaxed">
-            Start for free, then upgrade as you grow. All plans include our core features.
-          </p>
-        </div>
+        <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Pricing</div>
+        <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
+          Find the perfect plan
+        </h2>
+        <p className="mx-auto max-w-[700px] text-foreground/80 md:text-xl/relaxed">
+          Start for free, then upgrade as you grow. All plans include our core features.
+        </p>
       </div>
       <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12">
         {plans.map((plan) => (
-          <Card key={plan.name} className={cn("flex flex-col", plan.isPopular && "border-primary ring-2 ring-primary")}>
+          <Card key={plan.name} className={cn(
+              "flex flex-col bg-card/80 backdrop-blur-sm border-primary/10 transition-all",
+              plan.isPopular ? "border-primary ring-2 ring-primary shadow-2xl shadow-primary/20" : "hover:border-primary/30 hover:shadow-lg hover:shadow-primary/10"
+            )}>
             {plan.isPopular && (
               <div className="bg-primary text-primary-foreground text-center text-sm font-semibold py-1.5 rounded-t-lg">
                 Most Popular
               </div>
             )}
             <CardHeader>
-              <CardTitle>{plan.name}</CardTitle>
+              <CardTitle className={cn(plan.isPopular && "text-primary")}>{plan.name}</CardTitle>
               <div className="flex items-baseline gap-1">
                 <span className="text-4xl font-bold">{plan.price}</span>
                 <span className="text-foreground/70">{plan.period}</span>
