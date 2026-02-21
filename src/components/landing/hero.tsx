@@ -3,8 +3,15 @@ import { ArrowRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="relative w-full pt-32 pb-24 md:pt-40 md:pb-32 lg:pt-48 lg:pb-40">
-      <div className="absolute inset-0 -z-10 h-full w-full bg-background bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,hsl(var(--primary)/0.1),rgba(255,255,255,0))]"></div>
+    <section className="relative w-full pt-32 pb-24 md:pt-40 md:pb-32 lg:pt-48 lg:pb-40 overflow-hidden">
+      <div className="absolute inset-0 -z-10 h-full w-full">
+        <img
+          src="https://media.giphy.com/media/3o752oeUYz6S2SHi5W/giphy.gif"
+          alt="Abstract background animation"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-background/80" />
+      </div>
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6 text-center">
           <div className="space-y-4">
