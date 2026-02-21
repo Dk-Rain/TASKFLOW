@@ -11,6 +11,7 @@ import { Badge } from "@/components/ui/badge";
 import { useToast } from "@/hooks/use-toast";
 import type { Task } from "@/lib/types";
 import { Sparkles, Bot, Clock, Loader2 } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const initialTasks: Task[] = [
   {
@@ -73,7 +74,7 @@ export function AiDemo() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] gap-8 items-center max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] gap-8 items-start max-w-6xl mx-auto">
         <Card className="bg-card/50 backdrop-blur-sm">
           <CardHeader>
             <CardTitle>Your Unsorted Tasks</CardTitle>
@@ -113,7 +114,7 @@ export function AiDemo() {
             </Button>
         </div>
 
-          <Card className="w-full bg-card/50 backdrop-blur-sm">
+          <Card className="w-full">
             <CardHeader>
               <CardTitle>AI-Sorted Task List</CardTitle>
             </CardHeader>
@@ -121,47 +122,56 @@ export function AiDemo() {
               {isPending && (
                 <div className="space-y-3 animate-pulse">
                   {[...Array(4)].map((_, i) => (
-                    <div key={i} className="p-4 rounded-lg border bg-muted/50 h-[124px]" />
+                    <div key={i} className="p-4 rounded-lg border bg-muted/50 h-[68px]" />
                   ))}
                 </div>
               )}
               {!isPending && !sortedData && (
-                <div className="text-center py-10 text-foreground/60 flex flex-col items-center justify-center h-[350px]">
-                  <Bot size={48} className="text-muted-foreground/50 mb-4"/>
-                  <p>Click the ✨ button to see the result</p>
+                <div className="text-center py-10 text-foreground/60 flex flex-col items-center justify-center min-h-[460px] bg-primary/5 rounded-lg border-2 border-dashed border-primary/30">
+                  <Bot size={48} className="text-primary/50 mb-4"/>
+                  <p className="font-medium">The AI-sorted list will appear here.</p>
+                  <p className="text-sm">Click the ✨ button to start!</p>
                 </div>
               )}
               {sortedData && (
                 <>
-                <Card className="mb-4 bg-accent/30 border-accent/50">
+                <Card className="mb-4 bg-accent border-secondary">
                     <CardHeader className="flex-row items-start gap-3 pb-2">
                         <Bot className="h-5 w-5 flex-shrink-0 text-primary mt-1" />
                         <CardTitle className="text-base font-semibold">AI Strategy</CardTitle>
                     </CardHeader>
                     <CardContent>
-                        <p className="text-sm text-accent-foreground/80">{sortedData.overallReasoning}</p>
+                        <p className="text-sm text-foreground/80">{sortedData.overallReasoning}</p>
                     </CardContent>
                 </Card>
-                <ul className="space-y-3">
-                  {sortedData.sortedTasks.map((task, index) => (
-                    <li key={index} className="p-4 rounded-lg border bg-background/50">
-                      <div className="flex justify-between items-start">
-                        <p className="font-semibold">{task.name}</p>
-                        <Badge variant="outline" className={priorityStyles[task.priority]}>{task.priority}</Badge>
-                      </div>
-                      <div className="mt-2 p-3 rounded-md bg-muted/30 text-sm space-y-2">
-                        <div className="flex items-center gap-2 font-medium">
-                            <Clock className="h-4 w-4 text-primary"/> 
-                            <p>Predicted Speed: <span className="font-semibold">{task.predictedCompletionSpeed}</span></p>
-                        </div>
-                         <div className="flex items-start gap-2 text-foreground/70">
-                            <Bot className="h-4 w-4 flex-shrink-0 mt-0.5 text-primary"/> 
-                            <p>{task.aiReasoning}</p>
-                        </div>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
+
+                <Accordion type="single" collapsible className="w-full space-y-2" defaultValue="item-0">
+                    {sortedData.sortedTasks.map((task, index) => (
+                    <AccordionItem value={`item-${index}`} key={index} className="border rounded-lg bg-background transition-colors data-[state=open]:bg-accent">
+                        <AccordionTrigger className="p-4 hover:no-underline font-semibold w-full text-left justify-between">
+                            <div className="flex items-center gap-4">
+                                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary font-bold">{index + 1}</span>
+                                {task.name}
+                            </div>
+                            <div className="flex items-center gap-4">
+                                <Badge variant="outline" className={`${priorityStyles[task.priority]}`}>{task.priority}</Badge>
+                            </div>
+                        </AccordionTrigger>
+                        <AccordionContent className="px-4 pb-4">
+                            <div className="p-3 rounded-md bg-background text-sm space-y-3 border-l-2 border-primary ml-5">
+                                <div className="flex items-center gap-2 font-medium">
+                                    <Clock className="h-4 w-4 text-primary"/>
+                                    <p>Predicted Speed: <span className="font-semibold">{task.predictedCompletionSpeed}</span></p>
+                                </div>
+                                <div className="flex items-start gap-2 text-foreground/70">
+                                    <Bot className="h-4 w-4 flex-shrink-0 mt-0.5 text-primary"/>
+                                    <p>{task.aiReasoning}</p>
+                                </div>
+                            </div>
+                        </AccordionContent>
+                    </AccordionItem>
+                    ))}
+                </Accordion>
                 </>
               )}
             </CardContent>
