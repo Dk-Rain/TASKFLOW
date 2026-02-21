@@ -10,6 +10,11 @@ import { cn } from "@/lib/utils";
 export function Header() {
   const [hasScrolled, setHasScrolled] = useState(false);
   const [isMenuOpen, setMenuOpen] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -54,32 +59,34 @@ export function Header() {
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-4">
-          <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
-            <SheetTrigger asChild>
-              <Button variant="outline" size="icon" className="md:hidden">
-                <Menu className="h-4 w-4" />
-                <span className="sr-only">Toggle navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="left">
-              <Link href="#" className="mr-6 flex items-center gap-2" onClick={closeMenu}>
-                <ListChecks className="h-6 w-6 text-primary" />
-                <span className="font-bold">TaskFlow</span>
-              </Link>
-              <div className="grid gap-2 py-6">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="flex w-full items-center py-2 text-lg font-semibold"
-                    onClick={closeMenu}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </SheetContent>
-          </Sheet>
+          {isMounted && (
+            <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="icon" className="md:hidden">
+                  <Menu className="h-4 w-4" />
+                  <span className="sr-only">Toggle navigation menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left">
+                <Link href="#" className="mr-6 flex items-center gap-2" onClick={closeMenu}>
+                  <ListChecks className="h-6 w-6 text-primary" />
+                  <span className="font-bold">TaskFlow</span>
+                </Link>
+                <div className="grid gap-2 py-6">
+                  {navLinks.map((link) => (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="flex w-full items-center py-2 text-lg font-semibold"
+                      onClick={closeMenu}
+                    >
+                      {link.label}
+                    </Link>
+                  ))}
+                </div>
+              </SheetContent>
+            </Sheet>
+          )}
         </div>
       </div>
     </header>
