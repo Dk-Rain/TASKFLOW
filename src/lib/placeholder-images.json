@@ -2,21 +2,21 @@
   "placeholderImages": [
     {
       "id": "testimonial-1",
-      "description": "Avatar for Sarah Jones",
-      "imageUrl": "https://images.unsplash.com/photo-1610655507808-a59293f4e332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MTYzMTE4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman portrait"
+      "description": "Avatar for Chiamaka Nwosu",
+      "imageUrl": "https://images.unsplash.com/photo-1596492095232-54a240d0469b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWdlcmlhbiUyMHdvbWFufGVufDB8fHx8MTcxODg5NzI0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nigerian woman"
     },
     {
       "id": "testimonial-2",
-      "description": "Avatar for Mark Chen",
-      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzE2MjQ5Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Avatar for Adekunle Adebayo",
+      "imageUrl": "https://images.unsplash.com/photo-1581456495146-65a71b2c8e52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMG1hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTcxODg5NzM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
     },
     {
       "id": "testimonial-3",
-      "description": "Avatar for Emily Rodriguez",
-      "imageUrl": "https://images.unsplash.com/photo-1711645169736-53327e726205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzcxNjA3NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman smiling"
+      "description": "Avatar for Fatima Olawale",
+      "imageUrl": "https://images.unsplash.com/photo-1621259203920-56395b8d6e35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjB3cml0aW5nfGVufDB8fHx8MTcxODg5NzQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman writing"
     }
   ]
 }

@@ -7,21 +7,21 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     image: PlaceHolderImages['testimonial-1'],
-    name: "Sarah Jones",
-    title: "Product Manager, Innovate Inc.",
-    quote: "TaskFlow has completely revolutionized my workflow. The AI Smart Sort feature is a game-changer, helping me focus on what truly matters. I'm more organized and productive than ever before.",
+    name: "Chiamaka Nwosu",
+    title: "UI/UX Designer from Lagos",
+    quote: "TaskFlow has been a lifesaver for my design projects. The AI sorting helps me prioritize client revisions and new mockups effortlessly. It has truly boosted my productivity!",
   },
   {
     image: PlaceHolderImages['testimonial-2'],
-    name: "Mark Chen",
-    title: "Freelance Developer",
-    quote: "As a freelancer juggling multiple projects, staying organized is key. TaskFlow's clean interface and powerful features keep me on track. I can't imagine my workday without it.",
+    name: "Adekunle Adebayo",
+    title: "Software Engineer from Abuja",
+    quote: "As a developer juggling multiple contracts, TaskFlow keeps my sprints organized. The clean UI and smart features mean I spend less time managing tasks and more time coding.",
   },
   {
     image: PlaceHolderImages['testimonial-3'],
-    name: "Emily Rodriguez",
-    title: "Student & Team Lead",
-    quote: "Managing group projects and my own coursework was a nightmare. TaskFlow makes it easy to delegate, track deadlines, and see our progress. It's an essential tool for any student.",
+    name: "Fatima Olawale",
+    title: "Freelance Writer from Ibadan",
+    quote: "From articles to social media content, my deadlines are always tight. TaskFlow's intuitive design helps me manage my content calendar seamlessly. It's the best tool for any freelance writer in Nigeria.",
   },
 ];
 
