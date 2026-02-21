@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Button } from '../ui/button';
-import { Github, Linkedin, Twitter, ListChecks, Phone, MapPin } from 'lucide-react';
+import { Github, Linkedin, Twitter, ListChecks, MapPin, Briefcase } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -18,10 +18,10 @@ export function Footer() {
                 <MapPin className="h-4 w-4 text-primary" />
                 <span>Port Harcourt, Rivers, Nigeria</span>
             </div>
-            <div className="flex items-center gap-2">
-                <Phone className="h-4 w-4 text-primary" />
-                <span>+2349134311576</span>
-            </div>
+            <Link href="https://dkrain.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Briefcase className="h-4 w-4 text-primary" />
+                <span>Portfolio</span>
+            </Link>
           </div>
           <div className="flex items-center gap-2">
             <Button variant="ghost" size="icon" asChild>
