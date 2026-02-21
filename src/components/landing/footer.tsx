@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Button } from '../ui/button';
-import { Github, Linkedin, Twitter, ListChecks, MapPin, Briefcase } from 'lucide-react';
+import { Github, Linkedin, Twitter, ListChecks, MapPin } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -18,10 +18,6 @@ export function Footer() {
                 <MapPin className="h-4 w-4 text-primary" />
                 <span>Port Harcourt, Rivers, Nigeria</span>
             </div>
-            <Link href="https://dkrain.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Briefcase className="h-4 w-4 text-primary" />
-                <span>contactMe</span>
-            </Link>
           </div>
           <div className="flex items-center gap-2">
             <Button variant="ghost" size="icon" asChild>
@@ -43,7 +39,17 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-foreground/60 gap-4">
           <p>© {new Date().getFullYear()} TaskFlow Inc. All rights reserved.</p>
-          <p>Designed by DKRain for Elevvo Intenship</p>
+          <p>
+            Designed by{' '}
+            <Link 
+              href="https://dkrain.netlify.app/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="font-semibold text-primary/90 hover:text-primary hover:underline underline-offset-4 transition-all hover:drop-shadow-[0_0_3px_hsl(var(--primary))]">
+              DKRain
+            </Link>{' '}
+            for Elevvo Intenship
+          </p>
         </div>
       </div>
     </footer>
